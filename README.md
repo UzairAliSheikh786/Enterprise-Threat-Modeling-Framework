@@ -38,3 +38,7 @@ This is a planning and learning artifact. It does **not** scan, access, or modif
 
 ---
 Prepared as an educational cybersecurity internship deliverable.
+
+## Search Keywords
+
+threat-modeling, stride, cybersecurity, risk-assessment, zero-trust, incident-response, security-architecture, information-security, html, javascript
