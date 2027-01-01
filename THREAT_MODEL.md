@@ -76,28 +76,32 @@ Priorities must be recalculated with system owners using actual business impact,
 Control selection should account for business needs, deployment architecture, usability, and compensating controls. The list is a recommendation set, not proof of implementation.
 
 ## 7. Incident response blueprint
-### Phase 1 — Preparation
+
+This simplified operational playbook is organized around the six NIST Cybersecurity Framework (CSF) 2.0 Functions. Govern, Identify, and Protect support preparation and risk management; Detect, Respond, and Recover organize incident handling. The practical steps below are illustrative and should be tailored to the organization's approved plan.
+
+### Govern, Identify, and Protect — preparation
 - Assign an incident commander and technical, legal/privacy, communications, and business contacts as appropriate.
 - Maintain asset, identity, dependency, and escalation inventories.
-- Pre-approve containment options and evidence-preservation procedures.
-- Test backup restoration and communication channels through exercises.
+- Define decision authority, reporting thresholds, and approved containment options.
+- Test backup restoration, evidence-preservation procedures, and communication channels.
 
-### Phase 2 — Detection and analysis
-- Validate the alert and establish a reliable timeline.
-- Preserve relevant logs and evidence with timestamps and access records.
+### Detect — detection and analysis
+- Monitor relevant events and validate suspicious activity.
+- Establish a reliable timeline and preserve relevant logs and evidence.
 - Determine affected identities, endpoints, applications, data, and trust boundaries.
 - Assess severity and notify designated owners according to the approved plan.
 
-### Phase 3 — Containment, eradication, and recovery
+### Respond — containment, eradication, and communication
 - Apply authorized containment, such as isolating affected hosts or revoking compromised sessions, under the incident lead's direction.
 - Preserve evidence before destructive changes where feasible and safe.
-- Remove the root cause, patch the entry point, and rotate exposed credentials.
-- Restore from verified clean sources and increase monitoring after recovery.
+- Remove the root cause, address the entry point, and rotate exposed credentials.
+- Coordinate required notifications and stakeholder communications.
 
-### Phase 4 — Post-incident activity
+### Recover — restoration and improvement
+- Restore from verified clean sources and validate system integrity.
+- Increase monitoring after recovery and check for recurrence.
 - Document impact, chronology, evidence, decisions, and communications.
-- Conduct a blameless root-cause and control-gap review.
-- Assign corrective actions with owners, priorities, and due dates.
+- Conduct a root-cause and control-gap review; assign corrective actions with owners and due dates.
 - Update detections, playbooks, training, and the threat model.
 
 Actual decisions must follow the organization's approved incident response plan, authorization model, legal obligations, and evidence-handling requirements.
@@ -115,7 +119,7 @@ This model is hypothetical and educational. It does not connect to any environme
 
 ## 10. References for further study
 - Microsoft STRIDE threat modeling overview: https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats
-- NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide: https://csrc.nist.gov/pubs/sp/800/61/r2/final
+- NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://csrc.nist.gov/pubs/sp/800/61/r3/final
 - NIST SP 800-207, Zero Trust Architecture: https://csrc.nist.gov/pubs/sp/800/207/final
 
 These references provide general methodology context; the specific scenarios and priorities above are illustrative model content.
