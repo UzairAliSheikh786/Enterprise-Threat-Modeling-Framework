@@ -41,4 +41,4 @@ Prepared as an educational cybersecurity internship deliverable.
 
 ## Search Keywords
 
-threat-modeling, stride, cybersecurity, risk-assessment, zero-trust, incident-response, security-architecture, information-security, html, javascript
+threat-modeling, enterprise-security, cybersecurity, information-security, stride, stride-analysis, security-architecture, risk-assessment, risk-prioritization, threat-register, attack-surface, trust-boundaries, zero-trust, zero-trust-architecture, security-controls, incident-response, incident-response-plan, security-dashboard, threat-analysis, governance-risk-compliance, security-planning, risk-management, html, css, javascript, interactive-dashboard, security-documentation, educational-project, cyber-risk, secure-design
